@@ -1,0 +1,36 @@
+{
+  "name": "hell-matrix-theme",
+  "displayName": "Hell Matrix",
+  "publisher": "ZDev",
+  "description": "VS Code theme: Hell green theme for phsycopath",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/catc0de1/hellMatrixTheme-vsce"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Hell Matrix",
+        "uiTheme": "vs-dark",
+        "path": "./themes/hell-matrix-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+    "[Hell Matrix]":
+      {
+        "editor.semanticHighlighting.enabled": false,
+        "editor.bracketPairColorization.enabled": false,
+        "editor.guides.bracketPairs": false
+      }
+    }
+  },
+  "icon": "icon.png"
+}
