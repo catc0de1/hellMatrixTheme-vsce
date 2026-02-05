@@ -10,11 +10,8 @@
     "editor.foreground": "#00FF00",
     "editor.lineHighlightBackground": "#000000",
     "editor.selectionBackground": "#00FF0020",
-    "editor.selectionHighlightBackground": "#00CC00",
     "editor.inactiveSelectionBackground": "#00FF0010",
-    "editor.wordHighlightBackground": "#00CC00",
     "editor.wordHighlightStrongBackground": "#00CC00",
-    "editor.selectionHighlightBorder": "#00FF00",
     "editor.rangeHighlightBorder": "#00FF00",
 
     "problemsErrorIcon.foreground": "#00ff00",
@@ -38,17 +35,6 @@
 
     "editorCursor.foreground": "#00FF00",
 
-    "editorBracketMatch.border": "#00FF00",
-    "editorBracketMatch.background": "#00000000",
-
-    "editorBracketHighlight.foreground1": "#00FF00",
-    "editorBracketHighlight.foreground2": "#00FF00",
-    "editorBracketHighlight.foreground3": "#00FF00",
-    "editorBracketHighlight.foreground4": "#00FF00",
-    "editorBracketHighlight.foreground5": "#00FF00",
-    "editorBracketHighlight.foreground6": "#00FF00",
-    "editorBracketHighlight.unexpectedBracket.foreground": "#00FF00",
-
     "editorLineNumber.foreground": "#00FF00",
     "editorLineNumber.activeForeground": "#00FF00",
 
@@ -59,9 +45,6 @@
     "editorIndentGuide.activeBackground1": "#00FF00",
 
     "editorGutter.background": "#000000",
-    "editorGutter.addedBackground": "#00FF00",
-    "editorGutter.modifiedBackground": "#00FF00",
-    "editorGutter.deletedBackground": "#00FF00",
 
     "editorGroup.border": "#00FF00",
     "editorGroupHeader.tabsBackground": "#000000",
@@ -155,29 +138,12 @@
     "gitDecoration.conflictingResourceForeground": "#00FF00",
     "gitDecoration.submoduleResourceForeground": "#00FF00",
 
-    "diffEditor.insertedTextBackground": "#00FF0015",
-    "diffEditor.removedTextBackground": "#00FF0015",
     "diffEditor.border": "#00FF00",
     "diffEditor.diagonalFill": "#00FF00",
 
     "editorOverviewRuler.modifiedForeground": "#00FF00",
     "editorOverviewRuler.addedForeground": "#00FF00",
     "editorOverviewRuler.deletedForeground": "#00FF00",
-    "editorOverviewRuler.warningForeground": "#00FF00",
-    "editorOverviewRuler.errorForeground": "#00FF00",
-    "editorOverviewRuler.infoForeground": "#00FF00",
-
-    "editorGutter.commentRangeForeground": "#00FF00",
-
-    "editorError.foreground": "#00FF00",
-    "editorWarning.foreground": "#00FF00",
-    "editorInfo.foreground": "#00FF00",
-    "editorHint.foreground": "#00FF00",
-
-    "editorError.border": "#00FF00",
-    "editorWarning.border": "#00FF00",
-    "editorInfo.border": "#00FF00",
-    "editorHint.border": "#00FF00",
 
     "editorMarkerNavigationError.background": "#00FF00",
     "editorMarkerNavigationWarning.background": "#00FF00",
@@ -209,26 +175,6 @@
     "minimap.findMatchHighlight": "#00FF00",
     "minimap.errorHighlight": "#00FF00",
     "minimap.warningHighlight": "#00FF00",
-
-    "errorLens.errorBackground": "#001100",
-    "errorLens.errorForeground": "#00FF00",
-    "errorLens.errorMessageBackground": "#001100",
-    // "errorLens.errorMessageForeground": "#00FF00",  // not allowed
-
-    "errorLens.warningBackground": "#001100",
-    "errorLens.warningForeground": "#00FF00",
-    "errorLens.warningMessageBackground": "#001100",
-    // "errorLens.warningMessageForeground": "#00FF00",  // not allowed
-
-    "errorLens.infoBackground": "#001100",
-    "errorLens.infoForeground": "#00FF00",
-    "errorLens.infoMessageBackground": "#001100",
-    // "errorLens.infoMessageForeground": "#00FF00",  // not allowed
-
-    "errorLens.hintBackground": "#001100",
-    "errorLens.hintForeground": "#00FF00",
-    "errorLens.hintMessageBackground": "#001100",
-    // "errorLens.hintMessageForeground": "#00FF00",  // not allowed
 
     "errorLens.statusBarErrorForeground": "#00FF00",
     "errorLens.statusBarWarningForeground": "#00FF00",
@@ -275,6 +221,64 @@
     "terminalCursor.foreground": "#00FF00",
 
     "icon.foreground": "#00FF00",
+
+    // remove highlighting & tools
+    "editorError.foreground": "#00FF0000",
+    "editorError.border": "#00FF0000",
+    "editorError.background": "#00FF0000",
+    "editorWarning.foreground": "#00FF0000",
+    "editorWarning.border": "#00FF0000",
+    "editorWarning.background": "#00FF0000",
+    "editorInfo.foreground": "#00FF0000",
+    "editorInfo.border": "#00FF0000",
+    "editorInfo.background": "#00FF0000",
+    "editorHint.foreground": "#00FF0000",
+    "editorHint.border": "#00FF0000",
+
+    "editorOverviewRuler.errorForeground": "#00000000",
+    "editorOverviewRuler.warningForeground": "#00000000",
+    "editorOverviewRuler.infoForeground": "#00000000",
+    "editorOverviewRuler.bracketMatchForeground": "#00000000",
+
+    "editor.findMatchBackground": "#00000000",
+    "editor.findMatchBorder": "#00000000",
+    "editor.findMatchHighlightBackground": "#00000000",
+    "editor.findMatchHighlightBorder": "#00000000",
+
+    "editor.selectionHighlightBackground": "#00000000",
+    "editor.selectionHighlightBorder": "#00000000",
+    "editor.wordHighlightBackground": "#00000000",
+    "editor.wordHighlightBorder": "#00000000",
+    "editorBracketMatch.background": "#00000000",
+    "editorBracketMatch.border": "#00000000",
+
+    "editorBracketHighlight.foreground1": "#00000000",
+    "editorBracketHighlight.foreground2": "#00000000",
+    "editorBracketHighlight.foreground3": "#00000000",
+    "editorBracketHighlight.foreground4": "#00000000",
+    "editorBracketHighlight.foreground5": "#00000000",
+    "editorBracketHighlight.foreground6": "#00000000",
+
+    "editorBracketHighlight.unexpectedBracket.foreground": "#00000000",
+
+    "diffEditor.insertedTextBackground": "#00000000",
+    "diffEditor.removedTextBackground": "#00000000",
+    "diffEditor.insertedTextBorder": "#00000000",
+    "diffEditor.removedTextBorder": "#00000000",
+
+    "editorGutter.addedBackground": "#00000000",
+    "editorGutter.modifiedBackground": "#00000000",
+    "editorGutter.deletedBackground": "#00000000",
+    "editorGutter.commentRangeForeground": "#00000000",
+
+    "errorLens.errorBackground": "#00000000",
+    "errorLens.errorForeground": "#00000000",
+    "errorLens.warningBackground": "#00000000",
+    "errorLens.warningForeground": "#00000000",
+    "errorLens.infoBackground": "#00000000",
+    "errorLens.infoForeground": "#00000000",
+    "errorLens.hintBackground": "#00000000",
+    "errorLens.hintForeground": "#00000000"
   },
   "workbench.colorCustomizations": {
     "errorLens.errorForeground": "#00ff00",

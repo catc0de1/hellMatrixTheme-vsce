@@ -24,11 +24,17 @@
       }
     ],
     "configurationDefaults": {
-    "[Hell Matrix]":
-      {
+      "[Hell Matrix]": {
         "editor.semanticHighlighting.enabled": false,
         "editor.bracketPairColorization.enabled": false,
-        "editor.guides.bracketPairs": false
+        "editor.guides.bracketPairs": false,
+        "editor.inlayHints.enabled": "off",
+        "editor.codeLens": false,
+        "editor.lightbulb.enabled": "off",
+        "editor.renderValidationDecorations": "off",
+        "editor.selectionHighlight": false,
+        "editor.occurrencesHighlight": "off",
+        "breadcrumbs.enabled": false
       }
     }
   },
